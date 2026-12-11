@@ -1,0 +1,122 @@
+{
+ "ground_truth": {
+  "article": "Claude (AI)",
+  "range": "2026-11-11..2026-12-10",
+  "agent": "user",
+  "platform": "all-access",
+  "total": 207108,
+  "daily_average": 6904,
+  "busiest_day": "2026-11-19",
+  "busiest_views": 15114
+ },
+ "runs": {
+  "A1": {
+   "method": "api",
+   "answer_total_views": 207108,
+   "correct": true,
+   "duration_s": 8.4,
+   "model_calls": 3,
+   "failed_tool_calls": 0,
+   "net_work_tokens": 25070,
+   "total_tokens_processed": 264713,
+   "output_tokens": 666,
+   "model": "claude-sonnet-5-5"
+  },
+  "A2": {
+   "method": "api",
+   "answer_total_views": 207108,
+   "correct": true,
+   "duration_s": 8.3,
+   "model_calls": 3,
+   "failed_tool_calls": 0,
+   "net_work_tokens": 25056,
+   "total_tokens_processed": 264699,
+   "output_tokens": 682,
+   "model": "claude-sonnet-5-5"
+  },
+  "A3": {
+   "method": "api",
+   "answer_total_views": 207108,
+   "correct": true,
+   "duration_s": 8.2,
+   "model_calls": 3,
+   "failed_tool_calls": 0,
+   "net_work_tokens": 25058,
+   "total_tokens_processed": 264701,
+   "output_tokens": 682,
+   "model": "claude-sonnet-5-5"
+  },
+  "B1": {
+   "method": "python_playwright_script",
+   "answer_total_views": 11995,
+   "correct": false,
+   "duration_s": 186.7,
+   "model_calls": 8,
+   "failed_tool_calls": 2,
+   "net_work_tokens": 139027,
+   "total_tokens_processed": 779651,
+   "output_tokens": 3380,
+   "model": "claude-sonnet-5-5"
+  },
+  "B2": {
+   "method": "python_playwright_script",
+   "answer_total_views": 11995,
+   "correct": false,
+   "duration_s": 180.8,
+   "model_calls": 9,
+   "failed_tool_calls": 5,
+   "net_work_tokens": 150789,
+   "total_tokens_processed": 871671,
+   "output_tokens": 4267,
+   "model": "claude-sonnet-5-5"
+  },
+  "B3": {
+   "method": "python_playwright_script",
+   "answer_total_views": 207108,
+   "correct": true,
+   "duration_s": 223.4,
+   "model_calls": 8,
+   "failed_tool_calls": 3,
+   "net_work_tokens": 122139,
+   "total_tokens_processed": 762923,
+   "output_tokens": 4812,
+   "model": "claude-sonnet-5-5"
+  },
+  "C1": {
+   "method": "ai_in_chrome",
+   "answer_total_views": 11995,
+   "correct": false,
+   "duration_s": 14.7,
+   "model_calls": 7,
+   "failed_tool_calls": 1,
+   "net_work_tokens": 114993,
+   "total_tokens_processed": 676267,
+   "output_tokens": 1179,
+   "model": "claude-sonnet-5-5"
+  },
+  "C2": {
+   "method": "ai_in_chrome",
+   "answer_total_views": 207108,
+   "correct": true,
+   "duration_s": 21.3,
+   "model_calls": 10,
+   "failed_tool_calls": 0,
+   "net_work_tokens": 188225,
+   "total_tokens_processed": 992565,
+   "output_tokens": 1778,
+   "model": "claude-sonnet-5-5"
+  },
+  "C3": {
+   "method": "ai_in_chrome",
+   "answer_total_views": 11995,
+   "correct": false,
+   "duration_s": 15.2,
+   "model_calls": 8,
+   "failed_tool_calls": 0,
+   "net_work_tokens": 140982,
+   "total_tokens_processed": 784454,
+   "output_tokens": 1321,
+   "model": "claude-sonnet-5-5"
+  }
+ }
+}
